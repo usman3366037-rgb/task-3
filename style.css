@@ -1,0 +1,84 @@
+body{
+    background: linear-gradient(135deg, #84fab0, #8fd3f4);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container{
+    background: #ffffffcc;
+    width: 410px;
+    padding: 30px;
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+}
+
+h1{
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.input-box{
+    display: flex;
+    gap: 10px;
+}
+
+#taskInput{
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    font-size: 15px;
+}
+
+#addBtn{
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #0076ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#addBtn:hover{
+    background: #005fe0;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.btns button{
+    margin-left: 6px;
+    padding: 5px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.edit{
+    background: #ffe082;
+}
+
+.delete{
+    background: #ef5350;
+    color: white;
+}
+
+#emptyMsg{
+    text-align: center;
+    margin: 15px 0;
+    color: #444;
+}
